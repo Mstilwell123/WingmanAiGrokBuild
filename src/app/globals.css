@@ -117,8 +117,14 @@ select {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
+  gap: 6px;
   width: 100%;
+  max-width: 100%;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.site-header .page-wrap.header-bar {
   padding-left: 10px;
   padding-right: 10px;
 }
@@ -126,7 +132,7 @@ select {
 .wordmark {
   font-family: var(--font-heading), "Plus Jakarta Sans", sans-serif;
   font-weight: 700;
-  font-size: 1.125rem;
+  font-size: 18px;
   letter-spacing: -0.02em;
   text-decoration: none;
   white-space: nowrap;
@@ -145,13 +151,14 @@ select {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0 10px;
+  padding: 0 8px;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.14);
   text-decoration: none;
-  font-size: 1rem;
+  font-size: 16px;
   font-weight: 600;
   white-space: nowrap;
+  flex: 0 0 auto;
 }
 
 .header-search {
@@ -165,7 +172,10 @@ select {
   position: relative;
   display: flex;
   align-items: center;
+  min-width: 0;
   min-height: 44px;
+  overflow: hidden;
+  border-radius: 999px;
 }
 
 .header-search-icon {
@@ -182,7 +192,7 @@ select {
   height: 44px;
   border: 0;
   border-radius: 999px;
-  padding: 0 40px 0 36px;
+  padding: 0 36px 0 12px;
   background: #ffffff;
   color: #26324a;
   font-size: 16px;
@@ -208,7 +218,7 @@ select {
 
 .header-search-clear {
   position: absolute;
-  right: 2px;
+  right: 0;
   top: 50%;
   transform: translateY(-50%);
   width: 44px;
@@ -306,7 +316,8 @@ select {
   .header-label-short {
     display: none;
   }
-  .header-bar {
+  .header-bar,
+  .site-header .page-wrap.header-bar {
     gap: 12px;
     padding-left: var(--gutter);
     padding-right: var(--gutter);
@@ -316,8 +327,34 @@ select {
     max-width: 420px;
     margin: 0 auto;
   }
+  .header-search-icon {
+    display: block;
+  }
+  .header-search-input {
+    padding: 0 40px 0 36px;
+  }
   .header-search-dropdown {
     min-width: 100%;
+  }
+}
+
+@media (max-width: 379px) {
+  .header-search-icon {
+    display: none;
+  }
+  .header-search-input {
+    padding-left: 12px;
+    padding-right: 36px;
+  }
+}
+
+@media (min-width: 380px) and (max-width: 699px) {
+  .header-search-icon {
+    display: block;
+  }
+  .header-search-input {
+    padding-left: 32px;
+    padding-right: 36px;
   }
 }
 
