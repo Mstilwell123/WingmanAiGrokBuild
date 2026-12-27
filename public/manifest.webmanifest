@@ -1,0 +1,18 @@
+{
+  "name": "WingmanAI",
+  "short_name": "WingmanAI",
+  "description": "A calm AI coach before you sign, pay, or decide.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f9fe",
+  "theme_color": "#3b6fd4",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
