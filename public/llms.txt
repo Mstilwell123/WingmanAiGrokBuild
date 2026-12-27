@@ -1,0 +1,18 @@
+# WingmanAI (WingmanAi.us)
+
+WingmanAI is a calm AI coach. It helps a person prepare for high-stakes moments before they sign, pay, or decide.
+
+## What it is
+- 85 categories in 14 clusters, each with three subtopics
+- Worked flows: Medical, and Car Accident & Scene Capture
+- Scam emergency path with the AARP Fraud Watch Network Helpline 877-908-3360
+
+## What it is not
+- Not a lawyer, doctor, insurer, tax adviser, or emergency dispatcher
+- Does not diagnose, file claims, or contact anyone for the user
+- Call 911 first if anyone is hurt or in danger
+
+## Limits
+- Notes and accident capture stay on the device unless the user exports them
+- Partner links appear only after coaching, with FTC disclosure
+- No runtime third-party research APIs
