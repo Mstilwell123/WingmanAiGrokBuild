@@ -59,7 +59,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${heading.variable} ${body.variable} min-h-dvh`}>
-        <a className="skip-link" href="#main">
+        <a
+          className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-3 focus:py-2 focus:text-[color:var(--ink)] focus:shadow-sm"
+          href="#main"
+        >
           Skip to content
         </a>
         <SiteHeader />
